@@ -1,3 +1,3 @@
 
-![Character Sheet](https://postimg.cc/PNytQ2wv)
-![Armor Sheet](https://postimg.cc/Kk9HRk1j)
+![Character Sheet](https://i.postimg.cc/TYMpGs20/KNAVE-char-sheet.png)
+![Armor Sheet]https://i.postimg.cc/NFYqCRY6/KNAVE-armor-sheet.png)
